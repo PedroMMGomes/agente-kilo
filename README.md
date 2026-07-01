@@ -39,12 +39,12 @@ echo $env:OPENAI_API_KEY
 node agente.mjs
 
 # OU tarefa única (uma rodada e sai)
-node agente.mjs "crie um arquivo ideias.txt com 5 ideias de micro-SaaS de IA e liste a pasta"
+node agente.mjs "leia latencias.csv, calcule p50/p95/p99 por endpoint e salve um relatorio em RELATORIO.md com os 3 maiores outliers"
 ```
 
 ### No chat
 ```
-❯ escreva um README curto para um projeto de agentes MCP e salve em teste.md
+❯ refatore utils.py extraindo funcoes puras e adicione testes pytest para elas
 ❯ /melhorar escreva um texto sobre ia              (critica e reescreve o prompt)
 ❯ /ajuda
 ❯ /sair
@@ -66,15 +66,17 @@ $env:KILO_GATE="9"                # mais rigoroso
 
 ## Como é o fluxo (exemplo real de saída)
 ```
-🧭 [TAREFA] crie resumo.txt com 3 bullets sobre gatos e liste a pasta
+🧭 [TAREFA] leia latencias.csv, calcule p50/p95/p99 por endpoint e salve RELATORIO.md
 🤔 [iter 1] pensando…
-🔧 [TOOL] escrever_arquivo({"caminho":"resumo.txt","conteudo":"…"})
-👁️ [OBS] {"ok":true,"caminho":"…","bytes":142}
-💬 [agente] Criei o arquivo. Agora listo a pasta.
-🔧 [TOOL] listar_arquivos({"pasta":"."})
-👁️ [OBS] {"itens":[{"nome":"resumo.txt","tipo":"arquivo"},…]}
-💬 [agente] Pronto! resumo.txt criado com 3 bullets…
-🧪 [JUIZ] score=9/10 — cumpre a tarefa por completo
+🔧 [TOOL] ler_arquivo({"caminho":"latencias.csv"})
+👁️ [OBS] {"linhas":4820,"amostra":"endpoint,ms..."}
+💬 [agente] Li o CSV. Vou agrupar por endpoint e calcular os percentis.
+🔧 [TOOL] executar({"comando":"python -c \"import pandas,numpy...\""})
+👁️ [OBS] {"exitCode":0,"stdout":"p95 /chat=842ms ..."}
+🔧 [TOOL] escrever_arquivo({"caminho":"RELATORIO.md","conteudo":"…"})
+👁️ [OBS] {"ok":true,"bytes":1180}
+💬 [agente] Pronto. p95 do /chat está 4x acima do /completions — destaquei no relatório.
+🧪 [JUIZ] score=9/10 — calcula, identifica outliers e entrega relatório acionável
 ✅ [GATE] aprovado (>=8). Entregue.
 ```
 
