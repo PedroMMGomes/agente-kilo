@@ -1,0 +1,21 @@
+{
+  "model": "gpt-image-2",
+  "size": "1536x1024",
+  "n": 3,
+  "text": "AGENTE QUE SE AUTO-VALIDA",
+  "prompt": "README hero banner for \"agente-kilo\" — a single-file autonomous AI agent (no dependencies) that uses a ReAct loop (think → act → observe) and SELF-VALIDATES every output with an internal \"judge\" that scores it and forces self-correction if below a quality gate. Thesis: an agent that polices its own quality.\n\nEditorial isometric 3D illustration, premium tech palette: deep navy base (#0B1E2D), glowing teal/cyan (#22D3EE/#2DD4BF) primary, warm amber (#F59E0B) accent, soft off-white subjects. Dot-grid backdrop. Studio lighting, soft shadows, subtle bloom, high detail. No watermark, no logos.\n\nComposition (wide hero, 3 depth planes, ≤6 visual blocks, left→right reading):\n\nBACKGROUND — navy sky with faint dot-grid and a low teal constellation arc, generous headroom.\n\nMID PLANE (action band):\n- CENTER-LEFT (the AGENT — hero): a confident friendly stylized robot character (rounded body, glowing cyan visor with two eyes, calm focused expression), holding/producing a small glowing \"deliverable\" panel (a document/card). Around it, a clean visible ReAct loop: three small connected nodes labeled visually as THINK (brain/gear icon, cyan), ACT (tool/wrench icon, cyan), OBSERVE (eye icon, cyan) arranged in a tidy circular flow with thin glowing arrows.\n- CENTER-RIGHT (the JUDGE — the differentiator): a distinct, slightly elevated \"judge/gate\" station — a stylized balanced scale OR a glowing checkmark-inside-a-shield gate. The deliverable panel passes THROUGH this gate. A small amber \"score badge\" (e.g., a glowing \"9/10\" or a checkmark) appears above the gate, indicating approval. This is a clear focal checkpoint.\n- RIGHT (the OUTCOME, brightest): the approved, polished deliverable card emerging glowing on the other side of the gate with a soft amber halo — clearly improved/certified.\n\nFOREGROUND — subtle reflective ground plane catching navy/cyan/amber highlights.\n\nMood: trustworthy, precise, premium engineering. The visual hierarchy: the ROBOT (agent) and the JUDGE GATE are the protagonists; the loop shows autonomy, the gate shows self-validation. Convey \"it checks its own work.\"\n\nDo NOT include: office/business scenes, suits, sales charts, wireframe spheres, money, generic abstract beauty without meaning, social icons, watermarks, brand logos. Bold modern sans-serif text overlay reading exactly \"AGENTE QUE SE AUTO-VALIDA\", centered and clearly legible. Show ONLY this single headline — do NOT add any other labels, captions, callouts or annotations. Keep it to a maximum of 4 visual blocks.",
+  "files": [
+    {
+      "file": "C:\\1Repos\\agente-kilo\\docs\\readme-hero\\openai-1.png",
+      "kb": 1987
+    },
+    {
+      "file": "C:\\1Repos\\agente-kilo\\docs\\readme-hero\\openai-2.png",
+      "kb": 1886
+    },
+    {
+      "file": "C:\\1Repos\\agente-kilo\\docs\\readme-hero\\openai-3.png",
+      "kb": 1919
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# não commitar chaves
+.env
+*.env
+# saídas de teste opcionais
+resumo.txt
+ideias.txt
+teste.md

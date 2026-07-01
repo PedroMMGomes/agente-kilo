@@ -1,0 +1,18 @@
+README hero banner for "agente-kilo" — a single-file autonomous AI agent (no dependencies) that uses a ReAct loop (think → act → observe) and SELF-VALIDATES every output with an internal "judge" that scores it and forces self-correction if below a quality gate. Thesis: an agent that polices its own quality.
+
+Editorial isometric 3D illustration, premium tech palette: deep navy base (#0B1E2D), glowing teal/cyan (#22D3EE/#2DD4BF) primary, warm amber (#F59E0B) accent, soft off-white subjects. Dot-grid backdrop. Studio lighting, soft shadows, subtle bloom, high detail. No watermark, no logos.
+
+Composition (wide hero, 3 depth planes, ≤6 visual blocks, left→right reading):
+
+BACKGROUND — navy sky with faint dot-grid and a low teal constellation arc, generous headroom.
+
+MID PLANE (action band):
+- CENTER-LEFT (the AGENT — hero): a confident friendly stylized robot character (rounded body, glowing cyan visor with two eyes, calm focused expression), holding/producing a small glowing "deliverable" panel (a document/card). Around it, a clean visible ReAct loop: three small connected nodes labeled visually as THINK (brain/gear icon, cyan), ACT (tool/wrench icon, cyan), OBSERVE (eye icon, cyan) arranged in a tidy circular flow with thin glowing arrows.
+- CENTER-RIGHT (the JUDGE — the differentiator): a distinct, slightly elevated "judge/gate" station — a stylized balanced scale OR a glowing checkmark-inside-a-shield gate. The deliverable panel passes THROUGH this gate. A small amber "score badge" (e.g., a glowing "9/10" or a checkmark) appears above the gate, indicating approval. This is a clear focal checkpoint.
+- RIGHT (the OUTCOME, brightest): the approved, polished deliverable card emerging glowing on the other side of the gate with a soft amber halo — clearly improved/certified.
+
+FOREGROUND — subtle reflective ground plane catching navy/cyan/amber highlights.
+
+Mood: trustworthy, precise, premium engineering. The visual hierarchy: the ROBOT (agent) and the JUDGE GATE are the protagonists; the loop shows autonomy, the gate shows self-validation. Convey "it checks its own work."
+
+Do NOT include: office/business scenes, suits, sales charts, wireframe spheres, money, generic abstract beauty without meaning, social icons, watermarks, brand logos.
